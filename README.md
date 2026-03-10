@@ -1,58 +1,50 @@
 # Lincoln Gomes
 
-Analista na área de Esportes da Globo com foco em automação, dados e desenvolvimento de soluções para otimização operacional.
+Automation & Data Engineer
 
-Tenho experiência na criação de automações, análise de dados e desenvolvimento de ferramentas internas para apoiar processos operacionais e tomada de decisão.
+I build systems that automate operational workflows, process data and generate insights for decision making.
 
----
+Currently working in the Sports Operations area at Globo, developing automation and data solutions to optimize internal processes.
 
-## Áreas de interesse
+## Main Skills
 
-- Automação de processos
-- Engenharia de Dados
-- Data Analytics
-- Desenvolvimento de APIs
-- Machine Learning aplicado a operações
+Python  
+Data Automation  
+APIs  
+Data Analytics  
+Process Optimization  
 
----
+## Technologies
 
-## Projetos
+Python  
+Pandas  
+Selenium  
+SQL  
+Node.js  
+Power BI  
+Power Automate  
 
-Alguns projetos desenvolvidos:
+## Featured Projects
 
-- Automação de relatórios Media Pulse utilizando Python
-- Sistema de envio automático de escalas (Python + Selenium)
-- Sistema de análise de equipe e planejamento
-- API de pedidos em Node.js (teste técnico)
+Media Pulse Automation  
+Automation system for collecting and validating operational reports.
 
----
+Automatic Work Schedule Sender  
+System that generates and sends work schedules automatically via email and WhatsApp.
 
-## Tecnologias
+Team Planning Analysis System  
+Tool for analyzing operational workload and optimizing team allocation.
 
-**Linguagens e ferramentas**
+Orders API (Node.js)  
+REST API developed as a backend technical project.
 
-- Python
-- Node.js
-- SQL
+## Currently studying
 
-**Dados e automação**
+Data Engineering  
+API Architecture  
+Machine Learning applied to operations
 
-- Pandas
-- Selenium
-- Power BI
-- Power Automate
-
----
-
-## Atualmente estudando
-
-- Engenharia de Dados
-- Arquitetura de APIs
-- Machine Learning aplicado a operações
-
----
-
-## Contato
+## Contact
 
 LinkedIn  
 www.linkedin.com/in/lincoln-kaye-gomes-b89a44184

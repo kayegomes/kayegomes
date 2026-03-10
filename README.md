@@ -2,32 +2,47 @@
 
 Analista na área de Esportes da Globo com foco em automação, dados e desenvolvimento de soluções para otimização operacional.
 
-Atualmente estudando e desenvolvendo projetos em:
+Tenho experiência na criação de automações, análise de dados e desenvolvimento de ferramentas internas para apoiar processos operacionais e tomada de decisão.
 
-- Python
+---
+
+## Áreas de interesse
+
 - Automação de processos
-- APIs
-- Data Analytics
 - Engenharia de Dados
+- Data Analytics
+- Desenvolvimento de APIs
+- Machine Learning aplicado a operações
+
+---
 
 ## Projetos
 
-Alguns projetos que desenvolvi:
+Alguns projetos desenvolvidos:
 
-- Automação de relatórios Media Pulse com Python
+- Automação de relatórios Media Pulse utilizando Python
 - Sistema de envio automático de escalas (Python + Selenium)
 - Sistema de análise de equipe e planejamento
 - API de pedidos em Node.js (teste técnico)
 
+---
+
 ## Tecnologias
 
-Python  
-Pandas  
-Selenium  
-Node.js  
-SQL  
-Power BI  
-Power Automate  
+**Linguagens e ferramentas**
+
+- Python
+- Node.js
+- SQL
+
+**Dados e automação**
+
+- Pandas
+- Selenium
+- Power BI
+- Power Automate
+
+---
 
 ## Atualmente estudando
 
@@ -35,7 +50,12 @@ Power Automate
 - Arquitetura de APIs
 - Machine Learning aplicado a operações
 
+---
+
 ## Contato
 
-LinkedIn:  www.linkedin.com/in/lincoln-kaye-gomes-b89a44184
-Email: lincolnkaye@hotmail.com
+LinkedIn  
+www.linkedin.com/in/lincoln-kaye-gomes-b89a44184
+
+Email  
+lincolnkaye@hotmail.com

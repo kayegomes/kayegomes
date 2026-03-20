@@ -16,13 +16,12 @@ Process Optimization
 
 ## Technologies
 
-Python  
-Pandas  
-Selenium  
+Python (Pandas/PySpark)    
+GCP BigQuery  
 SQL  
-Node.js  
-Power BI  
-Power Automate  
+DBT  
+ML  
+GIT  
 
 ## Featured Projects
 
